@@ -19,9 +19,11 @@ Python-koodista olisi hyvä tehdä [Jupyter Notebook](https://jupyter.org/) -ver
 
 ## Kollaboraatio
 
-Kai GitHub-repon Issues, Discussions ja Projects riittää tällaisen kirjoitusprojektin organisoimiseen? Ei kai tähän tarvitse mitään muuta? 
+Kai [GitHub-repon](https://github.com/TomiToivio/data-aktivismin-opas) [Issues](https://github.com/TomiToivio/data-aktivismin-opas/issues), [Discussions](https://github.com/TomiToivio/data-aktivismin-opas/discussions)ja [Projects](https://github.com/TomiToivio/data-aktivismin-opas/projects) riittää tällaisen kirjoitusprojektin organisoimiseen? Ei kai tähän tarvitse mitään muuta? 
 
+## Videot
 
+Tämä ei välttämättä ole kovin oikeaoppista open sourcea, mutta tein oppaan videoita varten YouTube-kanavan.
 
 ## Tule mukaan
 
