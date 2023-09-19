@@ -9,13 +9,15 @@
 
 ## Kirjoitusalusta
 
-[BookStack](https://bookstack.datatiede.org/), [GitHub](https://github.com/TomiToivio/data-aktivismin-opas) vai [EtherPad](https://etherpad.opendev.org/p/j_STzvJeat0x-1kFbTQk)?
+FLOSS Manuals käytti ennen Booktypeä, mutta sen kehitys on loppunut. Nyt on valinnanvaraa mitä tässä projektissa tahtoo käyttää.
 
-Taitaa olla järkevintä että osallistujat käyttävät vapaavalintaista kirjoitusalustaa joka tuntuu luontevimmalta. Booksprinttien kaltaiseen kollaboratiiviseen kirjoittamiseen voidaan myös valita osallistujille sopivin alusta. Kasaan sitten sisällön tänne GitHub-repoon ja julkaisen oppaan [FLOSS Manualsin sivuilla](https://fi.flossmanuals.net) kun se on valmis.
+[BookStack](https://bookstack.datatiede.org/books/data-aktivistin-opas), [GitHub](https://github.com/TomiToivio/data-aktivismin-opas), Etherpad vai joku muu?
+
+Taitaa olla järkevintä että osallistujat käyttävät sitä kirjoitusalustaa joka tuntuu luontevimmalta. Booksprinttien kaltaiseen kollaboratiiviseen kirjoittamiseen voidaan myös valita osallistujille sopivin alusta. Etherpad olisi kyllä paras booksprintteihin. Tekstit voi kuitenkin kirjoittaa vaikka tekstinkäsittelyohjelmalla ja lähettää sähköpostilla, kuten usein tapahtuukin. Kasaan sitten sisällön tänne GitHub-repoon ja julkaisen oppaan [FLOSS Manualsin sivuilla](https://fi.flossmanuals.net) kun se on valmis.
 
 ## Koodi
 
-Python-koodista olisi hyvä tehdä [Jupyter Notebook](https://jupyter.org/) -versiot. Lukijat voivat sitten ajaa ne lokaalisti tai vaikka [Google Colabissa](https://colab.google/).
+Python-koodista olisi hyvä tehdä [Jupyter Notebook](https://jupyter.org/) -versiot. Lukijat voivat sitten ajaa ne lokaalisti tai vaikka [Google Colabissa](https://colab.google/). Jupyter Notebooksit siis ovat GitHubissa ja oppaassa on linkki niihin. Juuri Jupyter Notebooksien vuoksi GitHub olisikin luontevin kirjoitusalusta.
 
 ## Kollaboraatio
 
@@ -23,7 +25,11 @@ Kai [GitHub-repon](https://github.com/TomiToivio/data-aktivismin-opas) [Issues](
 
 ## Videot
 
-Tämä ei välttämättä ole kovin oikeaoppista open sourcea, mutta tein oppaan videoita varten YouTube-kanavan.
+Tämä ei välttämättä ole kovin oikeaoppista open sourcea, mutta tein oppaan videoita varten [YouTube-kanavan](https://www.youtube.com/channel/UC9rVF6eoQuQPiCxio679InQ). Videoita siis ei embeddata oppaaseen vaan niihin on vain linkki. Jos on YouTubea oikeaoppisempi vaihtoehto niin voi ehdottaa.
+
+## Viestintäkanava
+
+Tämä on todella arveluttava valinta, mutta tein nyt testiksi [Telegram-kanavan](https://t.me/dataaktivismi) reaaliaikaista viestintää varten. Saa taas ehdottaa oikeaoppisempaa vaihtoehtoa jos keksii sellaisen.
 
 ## Tule mukaan
 
